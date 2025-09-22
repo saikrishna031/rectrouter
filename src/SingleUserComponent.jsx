@@ -1,0 +1,30 @@
+// SingleUserComponent.jsx
+import React from 'react';
+
+const SingleUserComponent = ({ user, onDelete }) => {
+  return (
+    <tr>
+      <td>{user.name}</td>
+      <td>{user.email}</td>
+      <td>{user.phone}</td>
+      <td>{user.address}</td>
+      <td>
+        <button 
+          onClick={() => onDelete(user.id)}
+          style={{
+            padding: '5px 10px',
+            backgroundColor: '#ff4444',
+            color: 'white',
+            border: 'none',
+            borderRadius: '3px',
+            cursor: 'pointer'
+          }}
+        >
+          Delete
+        </button>
+      </td>
+    </tr>
+  );
+};
+
+export default SingleUserComponent;
